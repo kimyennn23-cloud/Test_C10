@@ -1,0 +1,40 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/ToggleNet.Dashboard/js/scheduling.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\scheduling.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-SfQMcGWpiB38c4ylStQz7qxEN3K5eOC313U2oq/gsgc="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"12591"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022SfQMcGWpiB38c4ylStQz7qxEN3K5eOC313U2oq/gsgc=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 05:44:35 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToggleNet.Dashboard/js/scheduling.vm06j4ghmh.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\scheduling.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"vm06j4ghmh"},{"Name":"integrity","Value":"sha256-SfQMcGWpiB38c4ylStQz7qxEN3K5eOC313U2oq/gsgc="},{"Name":"label","Value":"_content/ToggleNet.Dashboard/js/scheduling.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"12591"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022SfQMcGWpiB38c4ylStQz7qxEN3K5eOC313U2oq/gsgc=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 05:44:35 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToggleNet.Dashboard/js/targeting-rules.9158svxs18.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\targeting-rules.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"9158svxs18"},{"Name":"integrity","Value":"sha256-fVP\u002B0z7J2jdgV0HEM6JlBMRsOGCqOC06mXX4Wgbs5nI="},{"Name":"label","Value":"_content/ToggleNet.Dashboard/js/targeting-rules.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"20446"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022fVP\u002B0z7J2jdgV0HEM6JlBMRsOGCqOC06mXX4Wgbs5nI=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 05:44:35 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToggleNet.Dashboard/js/targeting-rules.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\targeting-rules.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-fVP\u002B0z7J2jdgV0HEM6JlBMRsOGCqOC06mXX4Wgbs5nI="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"20446"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022fVP\u002B0z7J2jdgV0HEM6JlBMRsOGCqOC06mXX4Wgbs5nI=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 05:44:35 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToggleNet.Dashboard/togglenet-dashboard.8ylbkt0n94.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\togglenet-dashboard.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"8ylbkt0n94"},{"Name":"integrity","Value":"sha256-4CtOmjVF5KlhqQi\u002BU1z6umet85zpIGy/snAamwrNW28="},{"Name":"label","Value":"_content/ToggleNet.Dashboard/togglenet-dashboard.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1845"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00224CtOmjVF5KlhqQi\u002BU1z6umet85zpIGy/snAamwrNW28=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 05:44:35 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ToggleNet.Dashboard/togglenet-dashboard.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\togglenet-dashboard.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-4CtOmjVF5KlhqQi\u002BU1z6umet85zpIGy/snAamwrNW28="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1845"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00224CtOmjVF5KlhqQi\u002BU1z6umet85zpIGy/snAamwrNW28=\u0022"},{"Name":"Last-Modified","Value":"Sat, 30 Aug 2025 05:44:35 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kimye\\Downloads\\Test_C10\\Test_C10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62501A5C-1D3F-4A44-91C2-F36F94DCE3F8}|Test_C10\\Test_C10.csproj|c:\\users\\kimye\\downloads\\test_c10\\test_c10\\test_c10\\tests\\dashboardtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62501A5C-1D3F-4A44-91C2-F36F94DCE3F8}|Test_C10\\Test_C10.csproj|solutionrelative:test_c10\\tests\\dashboardtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62501A5C-1D3F-4A44-91C2-F36F94DCE3F8}|Test_C10\\Test_C10.csproj|C:\\Users\\kimye\\Downloads\\Test_C10\\Test_C10\\test_c10\\tests\\menutests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62501A5C-1D3F-4A44-91C2-F36F94DCE3F8}|Test_C10\\Test_C10.csproj|solutionrelative:test_c10\\tests\\menutests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62501A5C-1D3F-4A44-91C2-F36F94DCE3F8}|Test_C10\\Test_C10.csproj|C:\\Users\\kimye\\Downloads\\Test_C10\\Test_C10\\test_c10\\pages\\menupage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62501A5C-1D3F-4A44-91C2-F36F94DCE3F8}|Test_C10\\Test_C10.csproj|solutionrelative:test_c10\\pages\\menupage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62501A5C-1D3F-4A44-91C2-F36F94DCE3F8}|Test_C10\\Test_C10.csproj|C:\\Users\\kimye\\Downloads\\Test_C10\\Test_C10\\test_c10\\base\\basetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62501A5C-1D3F-4A44-91C2-F36F94DCE3F8}|Test_C10\\Test_C10.csproj|solutionrelative:test_c10\\base\\basetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62501A5C-1D3F-4A44-91C2-F36F94DCE3F8}|Test_C10\\Test_C10.csproj|C:\\Users\\kimye\\Downloads\\Test_C10\\Test_C10\\test_c10\\pages\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62501A5C-1D3F-4A44-91C2-F36F94DCE3F8}|Test_C10\\Test_C10.csproj|solutionrelative:test_c10\\pages\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 178,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DashboardTests.cs",
+              "DocumentMoniker": "C:\\Users\\kimye\\Downloads\\Test_C10\\Test_C10\\Test_C10\\Tests\\DashboardTests.cs",
+              "RelativeDocumentMoniker": "Test_C10\\Tests\\DashboardTests.cs",
+              "ToolTip": "C:\\Users\\kimye\\Downloads\\Test_C10\\Test_C10\\Test_C10\\Tests\\DashboardTests.cs",
+              "RelativeToolTip": "Test_C10\\Tests\\DashboardTests.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvxAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:13:45.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MenuTests.cs",
+              "DocumentMoniker": "C:\\Users\\kimye\\Downloads\\Test_C10\\Test_C10\\Test_C10\\Tests\\MenuTests.cs",
+              "RelativeDocumentMoniker": "Test_C10\\Tests\\MenuTests.cs",
+              "ToolTip": "C:\\Users\\kimye\\Downloads\\Test_C10\\Test_C10\\Test_C10\\Tests\\MenuTests.cs",
+              "RelativeToolTip": "Test_C10\\Tests\\MenuTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:03:34.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BaseTest.cs",
+              "DocumentMoniker": "C:\\Users\\kimye\\Downloads\\Test_C10\\Test_C10\\Test_C10\\Base\\BaseTest.cs",
+              "RelativeDocumentMoniker": "Test_C10\\Base\\BaseTest.cs",
+              "ToolTip": "C:\\Users\\kimye\\Downloads\\Test_C10\\Test_C10\\Test_C10\\Base\\BaseTest.cs",
+              "RelativeToolTip": "Test_C10\\Base\\BaseTest.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:08:24.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MenuPage.cs",
+              "DocumentMoniker": "C:\\Users\\kimye\\Downloads\\Test_C10\\Test_C10\\Test_C10\\Pages\\MenuPage.cs",
+              "RelativeDocumentMoniker": "Test_C10\\Pages\\MenuPage.cs",
+              "ToolTip": "C:\\Users\\kimye\\Downloads\\Test_C10\\Test_C10\\Test_C10\\Pages\\MenuPage.cs",
+              "RelativeToolTip": "Test_C10\\Pages\\MenuPage.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA/wCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T08:50:49.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginPage.cs",
+              "DocumentMoniker": "C:\\Users\\kimye\\Downloads\\Test_C10\\Test_C10\\Test_C10\\Pages\\LoginPage.cs",
+              "RelativeDocumentMoniker": "Test_C10\\Pages\\LoginPage.cs",
+              "ToolTip": "C:\\Users\\kimye\\Downloads\\Test_C10\\Test_C10\\Test_C10\\Pages\\LoginPage.cs",
+              "RelativeToolTip": "Test_C10\\Pages\\LoginPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T08:50:48.45Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
